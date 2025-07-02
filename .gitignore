@@ -1,0 +1,5 @@
+.DS_Store
+.myenv
+admin.txt
+db.sqlite3
+**/__pycache__/

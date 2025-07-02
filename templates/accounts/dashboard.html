@@ -1,0 +1,19 @@
+<!-- templates/accounts/dashboard.html -->
+
+<h2>用户控制面板</h2>
+
+
+<h2>你好，{{ user.username }}!</h2>
+<p>你的身份是：{{ user_type }}</p>
+
+{% if user_type == '员工' %}
+    <p>你可以查看所有订单、帮助客户下单等。</p>
+{% elif user_type == '客户' %}
+    <p>你可以查看自己的订单、下新订单、修改订单。</p>
+{% else %}
+    <p>目前无权限信息。</p>
+{% endif %}
+
+
+<a href="{% url 'logout' %}">登出</a>
+
