@@ -14,7 +14,6 @@ from django.contrib.auth.models import User
 
 class Order(models.Model):
     customer = models.ForeignKey(User, on_delete=models.CASCADE)
-    order_id = models.PositiveIntegerField()
     # flower_name = models.CharField(max_length=100)
     # quantity = models.PositiveIntegerField()
     delivery_address = models.TextField(max_length=255, default='暂无地址')
